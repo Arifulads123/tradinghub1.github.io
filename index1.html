@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join Trader Trading Hub for free daily market analysis, trading setups and educational strategy sessions on Telegram.">
+  <title>Learn With Trader Trading Hub | Free Telegram Community</title>
+  <style>
+    :root {
+      --bg: #08111f;
+      --panel: #101d31;
+      --panel-light: #152640;
+      --text: #f4f7fb;
+      --muted: #a9b8cc;
+      --blue: #229ed9;
+      --cyan: #61d5ee;
+      --green: #36d399;
+      --line: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 5%, rgba(34,158,217,.17), transparent 30rem),
+        radial-gradient(circle at 90% 25%, rgba(54,211,153,.09), transparent 26rem),
+        var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    header { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:11px; font-weight:800; letter-spacing:.2px; }
+    .brand-mark {
+      width:40px; height:40px; display:grid; place-items:center; border-radius:12px;
+      color:#061321; font-weight:900; background:linear-gradient(135deg,var(--cyan),var(--green));
+    }
+    .nav-link { color:var(--muted); font-size:14px; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:9px;
+      padding:14px 22px; border-radius:12px; font-weight:800; color:white;
+      background:linear-gradient(135deg,#229ed9,#147bbd);
+      box-shadow:0 10px 30px rgba(34,158,217,.22);
+      transition:transform .2s, filter .2s;
+    }
+    .btn:hover { transform:translateY(-2px); filter:brightness(1.08); }
+    .btn-outline { background:transparent; border:1px solid var(--line); box-shadow:none; color:var(--text); }
+    .hero { padding:88px 0 70px; text-align:center; }
+    .eyebrow {
+      display:inline-flex; align-items:center; gap:8px; padding:7px 13px;
+      border:1px solid rgba(54,211,153,.3); border-radius:999px;
+      color:#8ef0c5; background:rgba(54,211,153,.08);
+      font-size:12px; font-weight:800; letter-spacing:1.2px; text-transform:uppercase;
+    }
+    h1 { max-width:850px; margin:22px auto 16px; font-size:clamp(38px,6vw,68px); line-height:1.06; letter-spacing:-2.4px; }
+    .gradient { background:linear-gradient(90deg,#62d9f0,#58e0ac); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .hero p { max-width:680px; margin:0 auto 28px; color:var(--muted); font-size:18px; }
+    .hero-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:760px; margin:54px auto 0; }
+    .stat { padding:20px 12px; border:1px solid var(--line); border-radius:16px; background:rgba(16,29,49,.72); }
+    .stat strong { display:block; font-size:28px; line-height:1.2; }
+    .stat span { color:var(--muted); font-size:13px; }
+    section { padding:66px 0; }
+    .section-heading { text-align:center; max-width:700px; margin:0 auto 34px; }
+    .section-heading h2 { margin:0 0 10px; font-size:clamp(28px,4vw,42px); letter-spacing:-1px; }
+    .section-heading p { margin:0; color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card {
+      padding:25px; border:1px solid var(--line); border-radius:18px;
+      background:linear-gradient(160deg,rgba(21,38,64,.92),rgba(16,29,49,.78));
+    }
+    .icon {
+      width:46px; height:46px; display:grid; place-items:center; border-radius:13px;
+      margin-bottom:17px; color:var(--cyan); background:rgba(97,213,238,.11); font-size:22px;
+    }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .why { background:rgba(255,255,255,.018); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .why-list { max-width:800px; margin:auto; display:grid; gap:14px; }
+    .why-item { display:flex; gap:15px; align-items:flex-start; padding:19px; border:1px solid var(--line); border-radius:15px; background:rgba(16,29,49,.65); }
+    .check { flex:0 0 28px; height:28px; display:grid; place-items:center; border-radius:50%; color:#071b17; background:var(--green); font-weight:900; }
+    .why-item h3 { margin:0 0 3px; font-size:16px; }
+    .why-item p { margin:0; color:var(--muted); font-size:14px; }
+    .testimonials { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    blockquote { margin:0; padding:24px; border:1px solid var(--line); border-radius:17px; background:var(--panel); color:#dce6f2; }
+    .stars { color:#ffd166; letter-spacing:2px; margin-bottom:12px; }
+    .quote-note { color:var(--muted); font-size:12px; margin-top:14px; }
+    .cta { padding:54px 25px; text-align:center; border:1px solid rgba(97,213,238,.2); border-radius:24px; background:linear-gradient(135deg,rgba(34,158,217,.16),rgba(54,211,153,.08)); }
+    .cta h2 { margin:0 0 10px; font-size:clamp(27px,4vw,40px); }
+    .cta p { color:var(--muted); margin:0 auto 24px; max-width:600px; }
+    footer { padding:28px 0; color:var(--muted); font-size:12px; text-align:center; border-top:1px solid var(--line); }
+    .disclaimer { max-width:850px; margin:12px auto 0; }
+    @media (max-width:760px) {
+      .nav-link { display:none; }
+      .hero { padding:65px 0 52px; }
+      .stats { gap:8px; margin-top:38px; }
+      .stat { padding:15px 7px; }
+      .stat strong { font-size:23px; }
+      .stat span { font-size:11px; }
+      .cards, .testimonials { grid-template-columns:1fr; }
+      section { padding:52px 0; }
+      h1 { letter-spacing:-1.5px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- IMPORTANT: Replace YOUR_TELEGRAM_LINK in both buttons with your real Telegram group/channel URL. -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        <span class="brand-mark">TTH</span>
+        <span>TRADER <span class="gradient">TRADING HUB</span></span>
+      </a>
+      <a class="nav-link" href="#why">Why Join Us?</a>
+      <a class="btn" href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">● 100% Free Trading Community</span>
+        <h1>Learn With <span class="gradient">Trader Trading Hub</span></h1>
+        <p>Free daily market analysis, trade setups and strategy sessions — delivered straight to your Telegram. Learn the market with clarity, discipline and a risk-first mindset.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank" rel="noopener noreferrer">Join Free on Telegram <span>➜</span></a>
+          <a class="btn btn-outline" href="#why">Explore the Community</a>
+        </div>
+        <div class="stats" aria-label="Community highlights">
+          <div class="stat"><strong>26K+</strong><span>Community Members</span></div>
+          <div class="stat"><strong>Daily</strong><span>Market Analysis</span></div>
+          <div class="stat"><strong>100% Free</strong><span>Community Access</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <h2>What You'll Get Inside</h2>
+          <p>Useful market education and structured trade ideas to support your own research and learning.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">📊</div>
+            <h3>Daily Market Analysis</h3>
+            <p>Follow clear, timely market updates and understand the key levels and trends traders are watching.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🎯</div>
+            <h3>Trade Setups</h3>
+            <p>Explore trade ideas with entry, target and stop-loss logic explained for learning purposes.</p>
+          </article>
+          <article class="card">
+            <div class="icon">📚</div>
+            <h3>Strategy Sessions</h3>
+            <p>Build your understanding of trading concepts and learn the reasoning behind a market setup.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Why Traders Follow Trading Hub</h2>
+          <p>We focus on learning the process — not blindly following tips.</p>
+        </div>
+        <div class="why-list">
+          <div class="why-item"><span class="check">✓</span><div><h3>Clear Daily Market Updates</h3><p>Get market analysis and educational setups shared regularly on trading days.</p></div></div>
+          <div class="why-item"><span class="check">✓</span><div><h3>Risk-First Approach</h3><p>Understand the role of entry levels, targets, stop losses and risk management.</p></div></div>
+          <div class="why-item"><span class="check">✓</span><div><h3>Learn the “Why”, Not Just the Tips</h3><p>Understand the thinking behind a setup so you can keep improving your own market knowledge.</p></div></div>
+          <div class="why-item"><span class="check">✓</span><div><h3>Free Community Access</h3><p>Join the Telegram community at no cost. No hidden membership fee is required to join.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <h2>What Members Say</h2>
+          <p>Community feedback shared by members.</p>
+        </div>
+        <div class="testimonials">
+          <blockquote><div class="stars">★★★★★</div>“Genuinely helped me understand how to read the market instead of blindly following calls.”<div class="quote-note">— Community member</div></blockquote>
+          <blockquote><div class="stars">★★★★★</div>“Consistent, clear and honest updates every single day.”<div class="quote-note">— Community member</div></blockquote>
+          <blockquote><div class="stars">★★★★★</div>“Highly recommended joining.”<div class="quote-note">— Community member</div></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <h2>Ready to Learn With Us?</h2>
+          <p>Join the free Trader Trading Hub Telegram community and start exploring daily market analysis and educational trading strategies.</p>
+          <a class="btn" href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank" rel="noopener noreferrer">Join Free on Telegram ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Trader Trading Hub</strong>
+      <p class="disclaimer">Disclaimer: Trading and investing involve risk. Content shared in this community is for educational and informational purposes only and is not financial advice or a recommendation to buy or sell any financial instrument. No profits or returns are guaranteed. Do your own research and consider your risk tolerance before making any financial decision.</p>
+      <p>© 2026 Trader Trading Hub. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
